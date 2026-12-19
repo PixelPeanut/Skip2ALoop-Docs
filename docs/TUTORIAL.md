@@ -39,21 +39,6 @@ Good to know:
 
 ---
 
-## Just look at it
-
-The plugin ships with a little demo level. In the Content Browser, find
-**`Plugins/Skip2ALoop Content/Demo/`**. If you don't see plugin folders, open the
-browser's **Settings** and tick *Show Plugin Content*. Open **`L_Skip2ALoopDemo`**.
-
-Two characters walk side by side with the same walk:
-
-| Anim Blueprint | What you're seeing |
-|---|---|
-| `ABP_Demo` | The stepped one. |
-| `no_Step`  | The plain, smoothly-interpolated version, for comparison. |
-
----
-
 ## Doing it by hand
 
 If you'd rather build it yourself: open an Anim Blueprint, go into the

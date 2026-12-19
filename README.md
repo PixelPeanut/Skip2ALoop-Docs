@@ -13,8 +13,8 @@ on or off (or change the look) live in-game.
 
 ## Quick start: one right-click
 
-> New here? The [step-by-step tutorial](docs/TUTORIAL.md) walks you from the
-> demo level to your own stepped character.
+> New here? The [step-by-step tutorial](docs/TUTORIAL.md) walks you
+> through stepping your own character.
 
 1. Install the plugin, then enable **Skip 2 a Loop** in Edit → Plugins.
 2. In the Content Browser, right-click a **Skeletal Mesh** and choose
