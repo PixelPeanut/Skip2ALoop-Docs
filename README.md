@@ -1,7 +1,7 @@
 # Skip 2 a Loop
 
 Make 3D characters animate like **stepped 2D frames**: the comic-book, "on twos"
-look, in Unreal Engine 5.7 and 5.8 (Windows).
+look, in Unreal Engine 5.7, 5.8 and 5.9 (Windows).
 
 Instead of smoothly interpolating every frame, the animation **holds each pose for
 a few frames and snaps to the next**, giving that hand-drawn feel. It works at

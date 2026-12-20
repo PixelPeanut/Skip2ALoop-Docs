@@ -8,7 +8,7 @@ We'll start with the one-click setup, then pick a look, then drive it from
 gameplay. The [README](../README.md) has every setting laid out, but you won't need
 most of them.
 
-> You'll need Unreal Engine 5.7 or 5.8 on Windows, with **Skip 2 a Loop** turned on
+> You'll need Unreal Engine 5.7, 5.8 or 5.9 on Windows, with **Skip 2 a Loop** turned on
 > under **Edit → Plugins**.
 
 ---
