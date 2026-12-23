@@ -41,6 +41,12 @@ in a post-process blueprint if you'd rather not touch gameplay blueprints.
 > **Tip:** place the node *before* your jiggle/physics/IK nodes to step them too, or
 > *after* to keep that secondary motion smooth.
 
+## See it first: the overview map
+
+In the Content Browser turn on **Settings > Show Plugin Content**, open
+`Plugins/Skip 2 a Loop/Overview/L_Skip2ALoop_Overview` and press **Play**. It shows
+every preset side by side, foot lock off and on, and the look being changed from gameplay.
+
 ## Pick a look: presets
 
 Set **Preset** on the node (or on the control component). Anything other than

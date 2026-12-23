@@ -13,6 +13,12 @@ most of them.
 
 ---
 
+## See it first: the overview map
+
+In the Content Browser turn on **Settings > Show Plugin Content**, open
+`Plugins/Skip 2 a Loop/Overview/L_Skip2ALoop_Overview` and press **Play**. It shows
+every preset side by side, foot lock off and on, and the look being changed from gameplay.
+
 ## The one-click way
 
 1. In the Content Browser, right-click your **Skeletal Mesh**.
